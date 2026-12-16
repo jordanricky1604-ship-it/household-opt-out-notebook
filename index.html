@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Household Opt-Out Notebook</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #faf8f1;
+      --card: #fffdf8;
+      --ink: #152e2b;
+      --muted: #465c54;
+      --line: #d0d8cd;
+      --green: #17493e;
+      --focus: #93430c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font: 1rem/1.55 "Atkinson Hyperlegible Next", system-ui, sans-serif;
+    }
+    main { max-width: 74rem; margin: auto; padding: clamp(1rem, 5vw, 4rem); }
+    header { max-width: 40rem; margin-block-end: 2rem; }
+    h1, h2 { font-family: Georgia, serif; font-weight: 600; line-height: 1.12; }
+    h1 { font-size: clamp(2.25rem, 6vw, 4.25rem); margin: .25em 0; }
+    h2 { font-size: 1.6rem; margin: 0 0 .7em; }
+    p { margin: 0 0 1rem; }
+    .publisher { color: var(--green); font-weight: 700; }
+    .hint { color: var(--muted); font-size: .94rem; }
+    .layout { display: grid; grid-template-columns: 1.1fr 1fr; gap: 1.5rem; }
+    .panel {
+      min-width: 0;
+      padding: clamp(1.1rem, 3vw, 2rem);
+      border: 1px solid var(--line);
+      border-radius: .75rem;
+      background: var(--card);
+    }
+    form { display: grid; gap: 1rem; }
+    .field { display: grid; gap: .25rem; }
+    label, dt { color: var(--ink); font-weight: 700; }
+    input, select, button {
+      min-height: 2.75rem;
+      min-width: 0;
+      font: inherit;
+    }
+    input, select {
+      width: 100%;
+      padding: .55rem .65rem;
+      border: 1px solid #82958a;
+      border-radius: .35rem;
+      background: white;
+      color: var(--ink);
+    }
+    .actions { display: flex; gap: .75rem; flex-wrap: wrap; margin-block-start: .3rem; }
+    button {
+      cursor: pointer;
+      border: 1px solid var(--green);
+      border-radius: .4rem;
+      padding: .5rem .85rem;
+      color: white;
+      background: var(--green);
+      font-weight: 700;
+    }
+    button[disabled] { opacity: .65; cursor: default; }
+    button[type="reset"] { color: var(--green); background: white; }
+    :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    dl { margin: 0; }
+    dl div { border-block-start: 1px solid var(--line); padding: .75rem 0; }
+    dd { min-height: 1.55rem; margin: .1rem 0 0; overflow-wrap: anywhere; }
+    footer { max-width: 48rem; margin-block-start: 1.6rem; }
+    a { color: var(--green); text-decoration-thickness: .1em; text-underline-offset: .18em; }
+    @media (max-width: 47rem) { .layout { grid-template-columns: 1fr; } }
+    @media print {
+      @page { margin: .65in; }
+      body, .panel { color: black; background: white; }
+      main { padding: 0; }
+      header { margin-block-end: 1rem; }
+      h1 { font-size: 27pt; }
+      .layout { display: block; }
+      .panel { padding: 0; border: 0; break-inside: avoid; }
+      .screen-only { display: none !important; }
+      dd:empty::after { content: "____________________________________"; }
+      footer { margin-block-start: 1rem; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="publisher">Total Adblock Concierge</p>
+    <h1>Household Opt-Out Notebook</h1>
+    <p class="screen-only">Write down what you asked a sender to change so you or someone helping you can follow up later. Keep the record on paper or save it as a PDF through your print dialog.</p>
+  </header>
+  <div class="layout">
+    <section class="panel screen-only" aria-labelledby="entry-heading">
+      <h2 id="entry-heading">Record one request</h2>
+      <p class="hint" id="data-hint">Write the sender’s public organization name. Leave phone numbers, home addresses, account numbers and passwords out of the record. Entries are cleared when the page closes or reloads.</p>
+      <noscript><p class="hint">Print this page for a blank copy to fill by hand.</p></noscript>
+      <form id="entry" autocomplete="off" aria-describedby="data-hint">
+        <div class="field">
+          <label for="sender">Sender or organization</label>
+          <input type="text" id="sender" maxlength="90" placeholder="Example Store">
+        </div>
+        <div class="field">
+          <label for="route">How you contacted them</label>
+          <select id="route">
+            <option value="">Choose a route</option>
+            <option>Verified website or form</option>
+            <option>Verified phone line</option>
+            <option>Verified email address</option>
+            <option>Postal mail</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="sent-on">Request date</label>
+          <input type="date" id="sent-on">
+        </div>
+        <div class="field">
+          <label for="status">Status</label>
+          <select id="status">
+            <option value="">Choose a status</option>
+            <option>To send</option>
+            <option>Sent, awaiting reply</option>
+            <option>Reply received, action pending</option>
+            <option>Sender confirmed the change</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="follow-up">Date to check again (optional)</label>
+          <input type="date" id="follow-up">
+        </div>
+        <p class="hint">Choose your next check based on any timing the sender gave you. An acknowledgment confirms receipt of your request. Record the change as confirmed when the sender says it took effect.</p>
+        <div class="actions">
+          <button type="button" id="print" disabled>Print or save as PDF</button>
+          <button type="reset" id="reset" disabled>Clear entry</button>
+        </div>
+      </form>
+    </section>
+    <section class="panel" aria-labelledby="record-heading">
+      <h2 id="record-heading">Follow-up record</h2>
+      <dl>
+        <div><dt>Sender or organization</dt><dd id="record-sender"></dd></div>
+        <div><dt>Contact route</dt><dd id="record-route"></dd></div>
+        <div><dt>Request date</dt><dd id="record-sent-on"></dd></div>
+        <div><dt>Status</dt><dd id="record-status"></dd></div>
+        <div><dt>Date to check again</dt><dd id="record-follow-up"></dd></div>
+      </dl>
+    </section>
+  </div>
+  <footer>
+    <p class="hint">Use the <a href="https://totaladblock.us/tools/request-tracker#what-to-record" rel="noreferrer">follow-up record guide</a> for examples of what to keep privately. The <a href="https://consumer.ftc.gov/articles/how-stop-junk-mail" rel="noreferrer">FTC’s junk mail guide</a> covers options for marketing mail and prescreened offers.</p>
+  </footer>
+</main>
+<script>
+  const form = document.getElementById("entry");
+  const printButton = document.getElementById("print");
+  const resetButton = document.getElementById("reset");
+  const fields = ["sender", "route", "sent-on", "status", "follow-up"];
+
+  function updateRecord() {
+    for (const field of fields) {
+      const value = document.getElementById(field).value;
+      document.getElementById("record-" + field).textContent = value.trim();
+    }
+  }
+
+  form.addEventListener("submit", (event) => event.preventDefault());
+  form.addEventListener("input", updateRecord);
+  form.addEventListener("change", updateRecord);
+  form.addEventListener("reset", (event) => {
+    event.preventDefault();
+    for (const field of fields) {
+      document.getElementById(field).value = "";
+    }
+    updateRecord();
+  });
+  window.addEventListener("beforeprint", updateRecord);
+  printButton.addEventListener("click", () => {
+    updateRecord();
+    window.print();
+  });
+  printButton.disabled = false;
+  resetButton.disabled = false;
+  updateRecord();
+</script>
+</body>
+</html>
