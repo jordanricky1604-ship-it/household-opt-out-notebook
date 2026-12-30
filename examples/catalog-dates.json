@@ -20,7 +20,7 @@
         "text": "<p>A shop prepares its mailing list for the <strong>Garden</strong> catalog. Your name is on it. The shop confirms this date later.</p>"
       },
       "background": {
-        "color": "#eef6e8"
+        "color": "#123f39"
       }
     },
     {
@@ -34,7 +34,7 @@
         "text": "<p>The shop confirms your request. “Starting today, we’ll leave you off new catalog lists.” Keep this message. The date is specific to this example.</p>"
       },
       "background": {
-        "color": "#fff0d9"
+        "color": "#4d2f22"
       }
     },
     {
@@ -48,7 +48,7 @@
         "text": "<p>The shop makes another list, this time for <strong>Kitchen</strong>. It later confirms your name was on this list too.</p>"
       },
       "background": {
-        "color": "#e4f1f9"
+        "color": "#143655"
       }
     },
     {
@@ -62,7 +62,7 @@
         "text": "<p><strong>Kitchen</strong> arrives. Its label matches the name and address in your opt-out. You note the issue and the day it arrived.</p>"
       },
       "background": {
-        "color": "#e4f1f9"
+        "color": "#143655"
       }
     },
     {
@@ -76,7 +76,7 @@
         "text": "<p>Now <strong>Garden</strong> arrives with the same label. Which issue would you ask the shop to check?</p><p>Use the dates below to compare the lists. Then go to March 26.</p>"
       },
       "background": {
-        "color": "#eef6e8"
+        "color": "#123f39"
       }
     },
     {
@@ -90,7 +90,7 @@
         "text": "<p><strong>Kitchen arrived first</strong> but its list came after the change. “My opt-out took effect March 8. Could you check why I was on the March 16 Kitchen list?”</p><p>Garden’s list was ready March 2. If list dates are unknown, ask the sender. Delivery order alone can’t tell you.</p><p><a href=\"https://totaladblock.us/privacy-guides/catalogs-still-arriving-after-opt-out#troubleshooting-decision-tree\">Check the label and timing</a></p>"
       },
       "background": {
-        "color": "#fff0d9"
+        "color": "#4d2f22"
       }
     }
   ]
