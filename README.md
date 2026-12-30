@@ -4,6 +4,8 @@ An offline worksheet for handing off a household marketing opt-out request. Reco
 
 ## Use it
 
+[How to print a record, fix a blank preview and update a reply](https://docs.page/jordanricky1604-ship-it/household-opt-out-notebook)
+
 1. Download `index.html` and open it in a browser. No installation or account is needed.
 2. Enter one request. In the status menu, distinguish a reply that acknowledges your message from a reply that confirms the change.
 3. Use **Print or save as PDF**. Use your browser’s print dialog to print a paper record or select **Save as PDF** if available.

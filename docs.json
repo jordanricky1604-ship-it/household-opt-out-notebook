@@ -1,0 +1,15 @@
+{
+  "name": "Household Opt-Out Notebook",
+  "description": "Choose the right reply status, print a usable record and update it when a sender confirms the change.",
+  "sidebar": [
+    {
+      "group": "Print and follow up",
+      "pages": [
+        {
+          "title": "Save and update a record",
+          "href": "/"
+        }
+      ]
+    }
+  ]
+}
