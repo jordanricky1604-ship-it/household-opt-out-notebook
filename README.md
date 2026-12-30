@@ -13,6 +13,14 @@ An offline worksheet for handing off a household marketing opt-out request. Reco
 
 For a blank worksheet without JavaScript, use your browser’s print command and write on the printed record.
 
+## Practice sharing less
+
+A friend offers to help with sale emails that kept coming after an opt-out. Which two lines from your log would you show them?
+
+[Try the five-checkbox redaction exercise in molab](https://molab.marimo.io/github/jordanricky1604-ship-it/household-opt-out-notebook/blob/main/examples/redaction.py/wasm). It loads a Python notebook in your browser. Use only the fictional example. If the interactive view cannot load, [try the same question on paper](examples/print-practice.txt).
+
+With Python and marimo installed, you can also run `marimo run examples/redaction.py` locally. To test all 32 possible selections, run `python examples/test_redaction.py`.
+
 ## What to enter
 
 A fictional example could be **Example Store**, **Verified website or form**, **December 3**, **Sent, awaiting reply**, and **December 17**. Pick your actual follow-up date using any timing the sender gives you.

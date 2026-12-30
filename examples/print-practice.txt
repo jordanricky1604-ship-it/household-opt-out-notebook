@@ -1,0 +1,20 @@
+Redact a request log before you share it
+A paper exercise from Total Adblock Concierge
+
+A shop sent another sale email after you opted out. A friend can help
+you decide which setting to check. Choose two lines for that friend.
+
+A. I opted out on May 4. Another sale email arrived on May 8.
+B. The address that received it.
+C. The shop's private reference number.
+D. My personal unsubscribe link.
+E. Which email preference should I check next?
+
+Pause here before reading the answer.
+
+A and E give the sequence and the question. A personal link may
+identify the subscriber. Keep B, C and D in your own records.
+Save the original confirmation and later message privately.
+Check your own copy to see whether it went to another address or list.
+
+No action here contacts the shop or changes any settings.
