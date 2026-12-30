@@ -38,6 +38,28 @@ On a larger screen, [try the five checkboxes in molab](https://molab.marimo.io/g
 
 With Python and marimo installed, you can also run `marimo run examples/redaction.py` locally. To test all 32 possible selections, run `python examples/test_redaction.py`.
 
+## Compare two catalog dates
+
+[Play the catalog timeline](https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=https://jordanricky1604-ship-it.github.io/household-opt-out-notebook/examples/catalog-dates.json&font=Default&lang=en&initial_zoom=2&height=650)
+
+Use the arrows to follow two catalogs that arrive out of order. Decide which one belongs in your follow-up before you reach March 26. All dates and promises in the exercise are fictional.
+
+<details>
+<summary>Try it here without the timeline</summary>
+
+A shop confirms that your opt-out will apply to new mailing lists starting March 8. Both catalogs have the same name and address. The shop tells you when it made each list.
+
+| Catalog | List prepared | Delivered |
+| --- | --- | --- |
+| Kitchen | March 16 | March 21 |
+| Garden | March 2 | March 25 |
+
+Which catalog would you ask about? **Kitchen.** Its list came after March 8, although the catalog arrived first. Ask the shop to check the March 16 list. If you only know the delivery dates, ask when the shop prepared the lists.
+
+</details>
+
+[Brookes Publishing explains how mail can already be in production.](https://support.brookespublishing.com/kb/article/51-i-submitted-a-remove-from-mail-request-why-am-i-still-receiving-catalogs-and-postcards/) Each shop has its own timetable.
+
 ## What to enter
 
 A fictional example could be **Example Store**, **Verified website or form**, **December 3**, **Sent, awaiting reply**, and **December 17**. Pick your actual follow-up date using any timing the sender gives you.
