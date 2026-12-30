@@ -15,9 +15,26 @@ For a blank worksheet without JavaScript, use your browser’s print command and
 
 ## Practice sharing less
 
-A friend offers to help with sale emails that kept coming after an opt-out. Which two lines from your log would you show them?
+A shop sent another sale email after you opted out. A friend can help you check your settings. Which **two** lines would you share? Use this fictional example and keep real messages private.
 
-[Try the five-checkbox redaction exercise in molab](https://molab.marimo.io/github/jordanricky1604-ship-it/household-opt-out-notebook/blob/main/examples/redaction.py/wasm). It loads a Python notebook in your browser. Use only the fictional example. If the interactive view cannot load, [try the same question on paper](examples/print-practice.txt).
+- **A.** I opted out on May 4. Another sale email arrived on May 8.
+- **B.** The address that received it.
+- **C.** My shop reference number.
+- **D.** My personal unsubscribe link.
+- **E.** Which email preference should I check next?
+
+<details>
+<summary>Check your two choices</summary>
+
+**A and E.** The dates show what happened, and the question tells your friend how to help. Your address, reference and personal link can identify you or your subscription. Keep them in your own file.
+
+</details>
+
+[Printable exercise](https://jordanricky1604-ship-it.github.io/household-opt-out-notebook/examples/print-practice.txt)
+
+[What to save privately](https://totaladblock.us/privacy-guides/emails-still-arriving-after-unsubscribe#local-evidence-checklist)
+
+On a larger screen, [try the five checkboxes in molab](https://molab.marimo.io/github/jordanricky1604-ship-it/household-opt-out-notebook/blob/main/examples/redaction.py/wasm). Scroll past the code to the choices. Select the shop reference and then clear it to see how the advice changes.
 
 With Python and marimo installed, you can also run `marimo run examples/redaction.py` locally. To test all 32 possible selections, run `python examples/test_redaction.py`.
 
