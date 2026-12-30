@@ -60,6 +60,29 @@ Which catalog would you ask about? **Kitchen.** Its list came after March 8, alt
 
 [Brookes Publishing explains how mail can already be in production.](https://support.brookespublishing.com/kb/article/51-i-submitted-a-remove-from-mail-request-why-am-i-still-receiving-catalogs-and-postcards/) Each shop has its own timetable.
 
+## Read a donor reply
+
+A request can ask for two changes. Which ones did the sender confirm?
+
+[Try three replies in LiaScript](https://liascript.github.io/course/?https://raw.githubusercontent.com/jordanricky1604-ship-it/household-opt-out-notebook/main/examples/reading-replies.md). Tap the circle beside your answer, then **Check**. If the contents panel covers the page, close it with the × in the corner. The exercise uses fictional replies and needs no personal details.
+
+<details>
+<summary>Read the examples without the interactive player</summary>
+
+Sam wants a charity to stop sending postal appeals and to keep Sam’s details off lists the charity rents or exchanges. Compare three possible replies to that same request.
+
+| The reply | What to record | What is still open |
+| --- | --- | --- |
+| We stopped your fundraising letters by post. | Postal appeals stopped. | Ask about both rentals and exchanges. |
+| We removed you from our exchange lists. | Exchanges stopped. | Ask about rentals and postal appeals. |
+| We stopped postal appeals and removed you from our rental and exchange lists. | Both requests confirmed. | Neither request needs more detail. The reply says nothing about donations. |
+
+</details>
+
+In the notebook, save a separate record for each request. Print or save the first before you clear it. A partial answer belongs under **Reply received, action pending** until the sender confirms the remaining part.
+
+[BBB Wise Giving Alliance explains the difference between a charity’s own mail and list sharing.](https://give.org/tips-for-donors/charity-mailing-list-removal)
+
 ## What to enter
 
 A fictional example could be **Example Store**, **Verified website or form**, **December 3**, **Sent, awaiting reply**, and **December 17**. Pick your actual follow-up date using any timing the sender gives you.
